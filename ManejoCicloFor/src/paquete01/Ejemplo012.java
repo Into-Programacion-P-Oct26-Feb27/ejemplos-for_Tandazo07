@@ -33,11 +33,10 @@ public class Ejemplo012 {
 
         }
 
-        cadenaFinal = String.format("%sCiclo con decremento de contador "
+        cadenaFinal = String.format("%sCiclo con incremento de contador "
                 + "de 3 en 3\n", cadenaFinal);
 
         for (int i = 0; i < 10; i += 3) {
-            System.out.printf("%d\n", i);
             cadenaFinal = String.format("%s%d\n", cadenaFinal, i);
             suma = suma + i;
 

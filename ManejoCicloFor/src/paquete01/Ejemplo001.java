@@ -22,7 +22,7 @@ public class Ejemplo001 {
                     cadenaFinal,i);
         }
         /*
-        No ingresamos al fork por que la variable i que es 11
+        No ingresamos al for por que la variable i que es 11
         es mayor a la expresion logica que es 10 y como no cumple la condicion
         no se inicia el ciclo
         */
